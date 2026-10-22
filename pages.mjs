@@ -96,7 +96,7 @@ export function homePage({ site, menu, markets, content }) {
 <section class="section section-wood" aria-labelledby="about-h">
   <div class="wrap about-grid">
     <div class="about-logo">
-      <img src="/images/logo-full-ink.png" alt="Mountain Whisk logo: a whisk rising like a hot-air balloon over a mountain range" loading="lazy">
+      ${img('/images/logo-full-ink.png', 'Mountain Whisk logo: a whisk rising like a hot-air balloon over a mountain range')}
     </div>
     <div class="about-copy">
       <p class="eyebrow">Our story</p>
@@ -145,7 +145,7 @@ export function homePage({ site, menu, markets, content }) {
   return {
     path: '/',
     fullTitle: `${site.business_name} | Organic Cottage Bakery in ${site.city}, ${site.state}`,
-    description: `Organic cottage bakery in ${site.city}, ${site.state} near Greers Ferry Lake. Cakes, cinnamon rolls, scones, cookies & breads made with unbleached flour, raw sugar & grass-fed butter.`,
+    description: `Organic cottage bakery in ${site.city}, ${site.state} near Greers Ferry Lake. Cakes, cinnamon rolls, scones, muffins & breads made with unbleached flour, raw sugar & grass-fed butter.`,
     body
   };
 }
@@ -222,8 +222,8 @@ export function menuPage({ site, menu }) {
 
   return {
     path: '/menu/',
-    title: 'Menu: Cakes, Cinnamon Rolls, Scones & Breads',
-    description: `See the ${site.business_name} menu: custom cakes, cinnamon rolls, scones, cookies and breads baked with clean ingredients in ${site.city}, ${site.state}. Offerings change with the seasons.`,
+    title: 'Menu: Cinnamon Rolls, Scones, Muffins, Cakes & Breads',
+    description: `See the ${site.business_name} menu: custom cakes, cinnamon rolls, scones, muffins and breads baked with clean ingredients in ${site.city}, ${site.state}. Offerings change with the seasons.`,
     body,
     schema
   };
@@ -346,7 +346,7 @@ export function celebrationsPage({ site, content }) {
 <section class="section center">
   <div class="wrap narrow">
     <h2>Every bake made with clean ingredients</h2>
-    <p>Unbleached flour, raw sugar, grass-fed butter and dye-free ingredients, whether it's a dozen cookies or a wedding dessert table.</p>
+    <p>Unbleached flour, raw sugar, grass-fed butter and dye-free ingredients, whether it's a box of scones or a wedding dessert table.</p>
     <a class="btn btn-primary" href="/contact/">Tell me about your plans</a>
   </div>
 </section>`;

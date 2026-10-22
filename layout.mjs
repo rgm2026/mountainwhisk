@@ -14,7 +14,7 @@ function bakeryLd(site) {
     '@id': absUrl(site, '/#bakery'),
     name: site.business_name,
     description:
-      'Organic cottage bakery in Shirley, Arkansas making cakes, cinnamon rolls, scones, cookies and breads with unbleached flour, raw sugar, grass-fed butter and dye-free ingredients.',
+      'Organic cottage bakery in Shirley, Arkansas making cakes, cinnamon rolls, scones, muffins and breads with unbleached flour, raw sugar, grass-fed butter and dye-free ingredients.',
     url: absUrl(site, '/'),
     image: absUrl(site, '/images/og-image.jpg'),
     logo: absUrl(site, '/images/logo-mark-ink.png'),
@@ -67,7 +67,7 @@ function footer(site) {
   return `<footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <img src="/images/logo-mark-cream.png" alt="" width="120" height="82" loading="lazy">
+      <img src="/images/logo-mark-cream.png" alt="" width="120" height="92" loading="lazy">
       <p class="script">Mountain Whisk</p>
       <p>Organic cottage bakery in ${esc(site.city)}, ${esc(site.state)}.<br>A more mindful approach to indulgence.</p>
     </div>
@@ -95,7 +95,7 @@ function footer(site) {
   </div>
   <div class="wrap footer-bottom">
     <p>${esc(site.disclosure)}</p>
-    <p>&copy; ${year} ${esc(site.business_name)}. All rights reserved.</p>
+    <p>&copy; ${year} ${esc(site.business_name)}. All rights reserved. &middot; Site by <a href="https://www.raregemmedia.com" rel="noopener">RARE Gem Media</a></p>
   </div>
 </footer>`;
 }

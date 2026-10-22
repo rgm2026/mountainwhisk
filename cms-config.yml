@@ -11,8 +11,8 @@ backend:
   auth_type: pkce
   app_id: YOUR_GITHUB_OAUTH_CLIENT_ID         # <- from your GitHub OAuth App
 
-site_url: https://example.com                 # <- your live website address
-display_url: https://example.com
+site_url: https://rgm2026-mountainwhisk-gl5g.vercel.app
+display_url: https://rgm2026-mountainwhisk-gl5g.vercel.app
 
 media_folder: images/uploads
 public_folder: /images/uploads
