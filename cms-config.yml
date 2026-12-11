@@ -11,8 +11,8 @@ backend:
   auth_type: pkce
   app_id: YOUR_GITHUB_OAUTH_CLIENT_ID         # <- from your GitHub OAuth App
 
-site_url: https://rgm2026-mountainwhisk-gl5g.vercel.app
-display_url: https://rgm2026-mountainwhisk-gl5g.vercel.app
+site_url: https://www.mountain-whisk.com
+display_url: https://www.mountain-whisk.com
 
 media_folder: images/uploads
 public_folder: /images/uploads
